@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.next/
+out/
+
+# Environment & secrets (keep .env*.example tracked!)
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.local.example
+
+# Uploaded files & logs
+aicop-node/uploads/*
+!aicop-node/uploads/.gitkeep
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
